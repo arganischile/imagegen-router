@@ -1,4 +1,4 @@
-# imagegen-router
+﻿# imagegen-router
 
 A tiny, dependency-free Python CLI that generates images with **quota-aware fallback**:
 it uses your Codex CLI image generation while you have quota (cost: $0), and the moment
@@ -22,7 +22,7 @@ Standard library only. Python 3.8+. Windows, macOS and Linux.
 ## Install
 
 ```bash
-git clone https://github.com/<you>/imagegen-router
+git clone https://github.com/arganischile/imagegen-router
 cd imagegen-router
 cp .env.example .env      # put your APIMART_API_KEY in it
 ```
